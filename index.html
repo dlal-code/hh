@@ -52,7 +52,7 @@ bgAudioToggle?.addEventListener('click', () => {
 
 audioPlayer.addEventListener('loadedmetadata', () => {
   if (isFinite(audioPlayer.duration)) {
-    seekBar.max = audioPlayer.duration;
+if (seekBar) seekBar.max = audioPlayer.duration || 0;
     const t = formatTime(audioPlayer.duration);
     totalTime.textContent = t;
     durationLabel.textContent = `0:00 — ${t}`;
