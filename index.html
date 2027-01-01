@@ -55,7 +55,7 @@ audioPlayer.addEventListener('loadedmetadata', () => {
 if (seekBar) seekBar.max = audioPlayer.duration || 0;
     const t = formatTime(audioPlayer.duration);
 if (totalTime) totalTime.textContent = t;
-if (durationLabel) durationLabel.textContent = ...;
+if (durationLabel) durationLabel.textContent = `0:00 - ${t}`;
   }
 });
 
